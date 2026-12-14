@@ -8,6 +8,12 @@
 
 - [`bemo`](https://github.com/elide-dev/bemo): SVM-specialized Netty transport
 
+- [`rote`](https://github.com/elide-dev/rote): Efficient software indexing
+
+- [`keris`](https://github.com/elide-dev/keris): Developer-oriented JWT structures
+
+- [`rhun`](https://github.com/elide-dev/rhun): Minimal but luxurious stage-1 installer binaries; `curl | bash` but cosmoified
+
 - [`truffledata`](https://github.com/elide-dev/truffledata): JIT-aware dataframes on Truffle
 
 - [`trufflecel`](https://github.com/elide-dev/truffledata): CEL (Common Expression Language) on Truffle
