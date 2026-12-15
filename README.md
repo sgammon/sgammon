@@ -14,6 +14,8 @@
 
 - [`rhun`](https://github.com/elide-dev/rhun): Minimal but luxurious stage-1 installer binaries; `curl | bash` but cosmoified
 
+- [`banda`](https://github.com/elide-dev/banda): Native Bazel with TruffleStar (Starlark on Truffle)
+
 - [`truffledata`](https://github.com/elide-dev/truffledata): JIT-aware dataframes on Truffle
 
 - [`trufflecel`](https://github.com/elide-dev/truffledata): CEL (Common Expression Language) on Truffle
