@@ -22,6 +22,8 @@
 
 - [`rules_graalvm`](https://github.com/sgammon/rules_graalvm): Use [GraalVM](https://graalvm.org) from [Bazel](https://bazel.build), with support for `native-image` on Linux, macOS, Windows, and Bazel 4-7.
 
+- [`rules_elide`](https://github.com/sgammon/rules_graalvm): Use [Elide](https://elide.dev) from [Bazel](https://bazel.build)
+
 - [`less.build`](https://less.build): Universal remote build cache for Maven, Gradle, Bazel, TurboRepo, CCache, SCCache, and more.
 
 ### I am a contributor to
