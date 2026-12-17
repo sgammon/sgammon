@@ -26,6 +26,8 @@
 
 - [`less.build`](https://less.build): Universal remote build cache for Maven, Gradle, Bazel, TurboRepo, CCache, SCCache, and more.
 
+- [`bazel-tern`](https://github.com/sgammon/bazel-tern): Beautiful Tern Surface Protocol support for Bazel
+
 ### I am a contributor to
 
 - [GraalVM](https://github.com/oracle/graal), [GraalJS](https://github.com/oracle/graaljs), [GraalPython](https://github.com/oracle/graalpython): “One VM to Rule Them All"
