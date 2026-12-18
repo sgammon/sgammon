@@ -24,6 +24,8 @@
 
 - [`rules_elide`](https://github.com/sgammon/rules_graalvm): Use [Elide](https://elide.dev) from [Bazel](https://bazel.build)
 
+- [`dickenballs`](https://github.com/sgammon/dickenballs): Generate Ben Dicken-style benchmark graphics with bouncing balls, see [`dickenballs.xyz`](https://dickenballs.xyz)
+
 - [`less.build`](https://less.build): Universal remote build cache for Maven, Gradle, Bazel, TurboRepo, CCache, SCCache, and more.
 
 - [`bazel-tern`](https://github.com/sgammon/bazel-tern): Beautiful Tern Surface Protocol support for Bazel
